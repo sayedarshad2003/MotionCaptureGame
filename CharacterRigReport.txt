@@ -1,0 +1,248 @@
+﻿================================================================================
+UNITY HUMANOID CHARACTER RIG INSPECTION REPORT
+Generated: 2026-11-25 16:28:59
+Unity Version: 6000.5.7f1
+================================================================================
+
+1. PACKAGE STATUS: UNITY ANIMATION RIGGING
+   - com.unity.animation.rigging installed: NO (NOT INSTALLED)
+
+--------------------------------------------------------------------------------
+PRIMARY CHARACTER IN SCENE: [PlayerCharacter] (Active Motion Capture Target)
+--------------------------------------------------------------------------------
+GameObject: PlayerCharacter
+Active in Hierarchy: True
+Position: (0.82, 0.52, 0.82), Rotation: (0.00, 180.00, 0.00), Scale: (1.00, 1.00, 1.00)
+
+Component [HumanoidMotionController]: ATTACHED & ACTIVE
+
+--- ANIMATOR & AVATAR STATUS ---
+Animator Component Found: YES (on 'PlayerCharacter')
+Apply Root Motion: False
+Culling Mode: CullUpdateTransforms
+Avatar Name: AjAvatar
+Avatar Is Valid: True
+Avatar Is Humanoid: True
+
+--- HUMAN BODY BONES (Core & Limbs) ---
+   [Hips              ] : FOUND -> 'mixamorig:Hips'
+   [Spine             ] : FOUND -> 'mixamorig:Spine'
+   [Chest             ] : FOUND -> 'mixamorig:Spine1'
+   [UpperChest        ] : FOUND -> 'mixamorig:Spine2'
+   [Neck              ] : FOUND -> 'mixamorig:Neck'
+   [Head              ] : FOUND -> 'mixamorig:Head'
+   [LeftShoulder      ] : FOUND -> 'mixamorig:LeftShoulder'
+   [RightShoulder     ] : FOUND -> 'mixamorig:RightShoulder'
+   [LeftUpperArm      ] : FOUND -> 'mixamorig:LeftArm'
+   [RightUpperArm     ] : FOUND -> 'mixamorig:RightArm'
+   [LeftLowerArm      ] : FOUND -> 'mixamorig:LeftForeArm'
+   [RightLowerArm     ] : FOUND -> 'mixamorig:RightForeArm'
+   [LeftHand          ] : FOUND -> 'mixamorig:LeftHand'
+   [RightHand         ] : FOUND -> 'mixamorig:RightHand'
+   [LeftUpperLeg      ] : FOUND -> 'mixamorig:LeftUpLeg'
+   [RightUpperLeg     ] : FOUND -> 'mixamorig:RightUpLeg'
+   [LeftLowerLeg      ] : FOUND -> 'mixamorig:LeftLeg'
+   [RightLowerLeg     ] : FOUND -> 'mixamorig:RightLeg'
+   [LeftFoot          ] : FOUND -> 'mixamorig:LeftFoot'
+   [RightFoot         ] : FOUND -> 'mixamorig:RightFoot'
+   [LeftToes          ] : FOUND -> 'mixamorig:LeftToeBase'
+   [RightToes         ] : FOUND -> 'mixamorig:RightToeBase'
+Core Humanoid Bones Mapped: 22 / 22
+
+--- FINGER BONES (Left Hand & Right Hand) ---
+Left Hand Fingers (15 Bones):
+   [Left Thumb Proximal       ] : FOUND -> 'mixamorig:LeftHandThumb1'
+   [Left Thumb Intermediate   ] : FOUND -> 'mixamorig:LeftHandThumb2'
+   [Left Thumb Distal         ] : FOUND -> 'mixamorig:LeftHandThumb3'
+   [Left Index Proximal       ] : FOUND -> 'mixamorig:LeftHandIndex1'
+   [Left Index Intermediate   ] : FOUND -> 'mixamorig:LeftHandIndex2'
+   [Left Index Distal         ] : FOUND -> 'mixamorig:LeftHandIndex3'
+   [Left Middle Proximal      ] : FOUND -> 'mixamorig:LeftHandMiddle1'
+   [Left Middle Intermediate  ] : FOUND -> 'mixamorig:LeftHandMiddle2'
+   [Left Middle Distal        ] : FOUND -> 'mixamorig:LeftHandMiddle3'
+   [Left Ring Proximal        ] : FOUND -> 'mixamorig:LeftHandRing1'
+   [Left Ring Intermediate    ] : FOUND -> 'mixamorig:LeftHandRing2'
+   [Left Ring Distal          ] : FOUND -> 'mixamorig:LeftHandRing3'
+   [Left Little Proximal      ] : FOUND -> 'mixamorig:LeftHandPinky1'
+   [Left Little Intermediate  ] : FOUND -> 'mixamorig:LeftHandPinky2'
+   [Left Little Distal        ] : FOUND -> 'mixamorig:LeftHandPinky3'
+   Total Left Finger Bones: 15 / 15
+
+Right Hand Fingers (15 Bones):
+   [Right Thumb Proximal      ] : FOUND -> 'mixamorig:RightHandThumb1'
+   [Right Thumb Intermediate  ] : FOUND -> 'mixamorig:RightHandThumb2'
+   [Right Thumb Distal        ] : FOUND -> 'mixamorig:RightHandThumb3'
+   [Right Index Proximal      ] : FOUND -> 'mixamorig:RightHandIndex1'
+   [Right Index Intermediate  ] : FOUND -> 'mixamorig:RightHandIndex2'
+   [Right Index Distal        ] : FOUND -> 'mixamorig:RightHandIndex3'
+   [Right Middle Proximal     ] : FOUND -> 'mixamorig:RightHandMiddle1'
+   [Right Middle Intermediate ] : FOUND -> 'mixamorig:RightHandMiddle2'
+   [Right Middle Distal       ] : FOUND -> 'mixamorig:RightHandMiddle3'
+   [Right Ring Proximal       ] : FOUND -> 'mixamorig:RightHandRing1'
+   [Right Ring Intermediate   ] : FOUND -> 'mixamorig:RightHandRing2'
+   [Right Ring Distal         ] : FOUND -> 'mixamorig:RightHandRing3'
+   [Right Little Proximal     ] : FOUND -> 'mixamorig:RightHandPinky1'
+   [Right Little Intermediate ] : FOUND -> 'mixamorig:RightHandPinky2'
+   [Right Little Distal       ] : FOUND -> 'mixamorig:RightHandPinky3'
+   Total Right Finger Bones: 15 / 15
+
+--- SKINNED MESH RENDERERS & BLEND SHAPES ---
+SkinnedMeshRenderer Components Count: 4
+
+SkinnedMeshRenderer: 'Boy01_Body_Geo' on GameObject 'Boy01_Body_Geo'
+   Mesh Name: 'Boy01_Body_Geo'
+   Vertex Count: 4936
+   Bone Count in Mesh: 82
+   Root Bone: mixamorig:Hips
+   Blend Shape Count: 0
+
+SkinnedMeshRenderer: 'Boy01_Brows_Geo' on GameObject 'Boy01_Brows_Geo'
+   Mesh Name: 'Boy01_Brows_Geo'
+   Vertex Count: 72
+   Bone Count in Mesh: 5
+   Root Bone: mixamorig:Neck
+   Blend Shape Count: 0
+
+SkinnedMeshRenderer: 'Boy01_Eyes_Geo' on GameObject 'Boy01_Eyes_Geo'
+   Mesh Name: 'Boy01_Eyes_Geo'
+   Vertex Count: 97
+   Bone Count in Mesh: 5
+   Root Bone: mixamorig:Neck
+   Blend Shape Count: 0
+
+SkinnedMeshRenderer: 'h_Geo' on GameObject 'h_Geo'
+   Mesh Name: 'h_Geo'
+   Vertex Count: 49
+   Bone Count in Mesh: 8
+   Root Bone: mixamorig:Spine2
+   Blend Shape Count: 0
+
+Total Blend Shapes Across All Meshes: 0
+
+Facial Feature Blend Shape Support:
+   - Eye Blinking: NO
+   - Mouth Opening: NO
+   - Smile: NO
+   - Eyebrows: NO
+
+--- CHARACTER TRANSFORM HIERARCHY ---
+- PlayerCharacter [Animator, HumanoidMotionController, HumanoidHandGestureAnimator]
+  - Boy01_Body_Geo [SkinnedMeshRenderer]
+  - Boy01_Brows_Geo [SkinnedMeshRenderer]
+  - Boy01_Eyes_Geo [SkinnedMeshRenderer]
+  - h_Geo [SkinnedMeshRenderer]
+  - mixamorig:Hips
+    - mixamorig:LeftUpLeg
+      - mixamorig:LeftLeg
+        - mixamorig:LeftFoot
+          - mixamorig:LeftToeBase
+            - mixamorig:LeftToe_End
+          - mixamorig:LFootTongue
+    - mixamorig:RightUpLeg
+      - mixamorig:RightLeg
+        - mixamorig:RightFoot
+          - mixamorig:RFootTongue
+          - mixamorig:RightToeBase
+            - mixamorig:RightToe_End
+    - mixamorig:Spine
+      - mixamorig:Spine1
+        - mixamorig:LBackpack_Strap
+        - mixamorig:RBackpack_Strap
+        - mixamorig:Spine2
+          - mixamorig:Backpack
+          - mixamorig:Hood
+            - mixamorig:Hood1
+          - mixamorig:LeftShoulder
+            - mixamorig:LeftArm
+              - mixamorig:LeftForeArm
+                - mixamorig:LeftHand
+                  - mixamorig:LeftHandIndex1
+                    - mixamorig:LeftHandIndex2
+                      - mixamorig:LeftHandIndex3
+                        - mixamorig:LeftHandIndex4
+                  - mixamorig:LeftHandMiddle1
+                    - mixamorig:LeftHandMiddle2
+                      - mixamorig:LeftHandMiddle3
+                        - mixamorig:LeftHandMiddle4
+                  - mixamorig:LeftHandPinky1
+                    - mixamorig:LeftHandPinky2
+                      - mixamorig:LeftHandPinky3
+                        - mixamorig:LeftHandPinky4
+                  - mixamorig:LeftHandRing1
+                    - mixamorig:LeftHandRing2
+                      - mixamorig:LeftHandRing3
+                        - mixamorig:LeftHandRing4
+                  - mixamorig:LeftHandThumb1
+                    - mixamorig:LeftHandThumb2
+                      - mixamorig:LeftHandThumb3
+                        - mixamorig:LeftHandThumb4
+                - mixamorig:LSleeve
+          - mixamorig:LHoodieString
+            - mixamorig:LHoodieString1
+              - mixamorig:LHoodieString2
+          - mixamorig:Neck
+            - mixamorig:Head
+              - mixamorig:HairA
+              - mixamorig:HairB
+              - mixamorig:Hat
+              - mixamorig:HeadTop_End
+          - mixamorig:RHoodieString
+            - mixamorig:RHoodieString1
+              - mixamorig:RHoodieString2
+          - mixamorig:RightShoulder
+            - mixamorig:RightArm
+              - mixamorig:RightForeArm
+                - mixamorig:RightHand
+                  - mixamorig:RightHandIndex1
+                    - mixamorig:RightHandIndex2
+                      - mixamorig:RightHandIndex3
+                        - mixamorig:RightHandIndex4
+                  - mixamorig:RightHandMiddle1
+                    - mixamorig:RightHandMiddle2
+                      - mixamorig:RightHandMiddle3
+                        - mixamorig:RightHandMiddle4
+                  - mixamorig:RightHandPinky1
+                    - mixamorig:RightHandPinky2
+                      - mixamorig:RightHandPinky3
+                        - mixamorig:RightHandPinky4
+                  - mixamorig:RightHandRing1
+                    - mixamorig:RightHandRing2
+                      - mixamorig:RightHandRing3
+                        - mixamorig:RightHandRing4
+                  - mixamorig:RightHandThumb1
+                    - mixamorig:RightHandThumb2
+                      - mixamorig:RightHandThumb3
+                        - mixamorig:RightHandThumb4
+                - mixamorig:RSleeve
+
+--------------------------------------------------------------------------------
+ANIMATOR CONTROLLER CONFIGURATION
+--------------------------------------------------------------------------------
+Controller Name: PlayerAnimator
+Parameters Count: 5
+   Param: 'Speed' (Float) default: 0
+   Param: 'IsJumping' (Bool) default: 0
+   Param: 'IsCrouching' (Bool) default: 0
+   Param: 'IsWaving' (Bool) default: 0
+   Param: 'IsTurning' (Bool) default: 0
+Layers Count: 1
+   Layer: 'Base Layer' (Weight: 0, IKPass: False)
+      Default State: Idle
+      State: 'Idle' -> Motion: Breathing Idle (AnimationClip), Speed: 1
+      State: 'Run' -> Motion: Standard Run (AnimationClip), Speed: 1
+      State: 'Walk' -> Motion: Walking (AnimationClip), Speed: 1
+      State: 'Jump' -> Motion: Jump (AnimationClip), Speed: 1
+      State: 'Crouch' -> Motion: Crouching Idle (AnimationClip), Speed: 1
+      State: 'Wave' -> Motion: Waving (AnimationClip), Speed: 1
+      State: 'Turn' -> Motion: Left Turn (AnimationClip), Speed: 1
+
+================================================================================
+SUMMARY & REAL-TIME IK RECOMMENDATIONS
+================================================================================
+1. Body Bones Coverage: Complete Humanoid standard coverage.
+2. Finger Tracking: Full 15 finger bones per hand (30 total) are present and mapped.
+3. Facial Blend Shapes: No blendshapes are present on the current mesh.
+4. IK Approaches Comparison:
+   - Unity Built-in Animator IK (OnAnimatorIK / IKPass): Already available, 0 extra packages.
+   - Unity Animation Rigging Package (com.unity.animation.rigging): Procedural multi-constraint IK.
+   - Direct Transform / Forward Kinematic Joint Rotation: Lightweight for fingers and head.

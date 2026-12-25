@@ -1,0 +1,294 @@
+fileFormatVersion: 2
+guid: f5a4d655be803114fa12f06ef3055851
+ModelImporter:
+  serializedVersion: 24501
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: LowPoly-Characters(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: FM-lowpoly
+      parentName: LowPoly-Characters(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000000021855694, y: -0.00000004371139, z: 1.0165751e-15, w: 1}
+      scale: {x: 100, y: 100, z: 100}
+    - name: M-lowpoly
+      parentName: LowPoly-Characters(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000000021855694, y: -0.00000004371139, z: 1.0165751e-15, w: 1}
+      scale: {x: 100, y: 100, z: 100}
+    - name: LowPolyGuy-Rig
+      parentName: LowPoly-Characters(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071067, y: -0.000000030908616, z: 0.000000030908623, w: 0.7071068}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Root
+      parentName: LowPolyGuy-Rig
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.000000039961662, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: DEF.Hips
+      parentName: Root
+      position: {x: -0, y: 0.000070717746, z: 0.0038654725}
+      rotation: {x: 0.79567033, y: -0.000000045731326, z: -0.00000006007144, w: 0.6057299}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF.Spine
+      parentName: Root
+      position: {x: -4.440892e-18, y: -0.00023335515, z: 0.004966607}
+      rotation: {x: 0.7172875, y: -0.000000083062346, z: -0.00000008550732, w: 0.69677734}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: DEF.Chest
+      parentName: Root
+      position: {x: -4.4408916e-18, y: -0.0002722259, z: 0.006306287}
+      rotation: {x: 0.5779766, y: -0.00000009728114, z: -0.00000006890018, w: 0.81605333}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: DEF.Neck
+      parentName: Root
+      position: {x: -4.4408895e-18, y: 0.0002713169, z: 0.007851197}
+      rotation: {x: 0.78409266, y: 1.102485e-14, z: -1.39282845e-14, w: 0.6206438}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF.Head
+      parentName: Root
+      position: {x: 1.8974785e-17, y: 0.00011583383, z: 0.008510291}
+      rotation: {x: 0.7158379, y: 1.2403706e-14, z: -1.2715835e-14, w: 0.6982665}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: DEF.Shoulder.L
+      parentName: Root
+      position: {x: -0.00020225905, y: 0.00003096588, z: 0.0075269686}
+      rotation: {x: -0.024587194, y: -0.019156141, z: 0.5723524, w: 0.8194152}
+      scale: {x: 1, y: 1, z: 0.9999998}
+    - name: DEF.UpArm.L
+      parentName: Root
+      position: {x: -0.0010978342, y: 0.00035937488, z: 0.0074675004}
+      rotation: {x: -0.4317053, y: 0.11243547, z: 0.46356776, w: 0.76556766}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF.ForArm.L
+      parentName: Root
+      position: {x: -0.0024669408, y: 0.00069444923, z: 0.0065227817}
+      rotation: {x: -0.5230456, y: 0.07778962, z: 0.51938957, w: 0.6712724}
+      scale: {x: 0.9999998, y: 1, z: 1}
+    - name: DEF.Hand.L
+      parentName: Root
+      position: {x: -0.0037334291, y: 0.000553461, z: 0.0055120913}
+      rotation: {x: -0.5374087, y: 0.01169708, z: 0.5532286, w: 0.63639075}
+      scale: {x: 0.9999999, y: 1, z: 0.9999999}
+    - name: DEF.Finger-01.L
+      parentName: Root
+      position: {x: -0.0039946306, y: 0.0004843113, z: 0.005267527}
+      rotation: {x: -0.5745506, y: -0.05174415, z: 0.5242264, w: 0.626419}
+      scale: {x: 0.9999999, y: 1, z: 0.9999999}
+    - name: DEF.Finger-02.L
+      parentName: Root
+      position: {x: -0.004184114, y: 0.00041774331, z: 0.005021971}
+      rotation: {x: -0.6614095, y: -0.073176615, z: 0.5283851, w: 0.52724934}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: DEF.Thumbs-01.L
+      parentName: Root
+      position: {x: -0.0038729124, y: 0.0004471025, z: 0.0055434345}
+      rotation: {x: -0.103406444, y: 0.02699517, z: 0.94903815, w: 0.29648784}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999964}
+    - name: DEF.Thumbs-02.L
+      parentName: Root
+      position: {x: -0.003975026, y: 0.00029928228, z: 0.0055416236}
+      rotation: {x: -0.14787768, y: -0.17388788, z: 0.97308326, w: 0.03168954}
+      scale: {x: 1, y: 0.99999994, z: 0.9999996}
+    - name: DEF.Thumbs-03.L
+      parentName: Root
+      position: {x: -0.003977133, y: 0.00010646677, z: 0.0054700957}
+      rotation: {x: -0.13994323, y: -0.19989744, z: 0.969656, w: -0.014972266}
+      scale: {x: 1, y: 0.9999998, z: 0.9999995}
+    - name: DEF.Upleg.L
+      parentName: Root
+      position: {x: -0.00063704833, y: 0.0001232895, z: 0.0044270772}
+      rotation: {x: 0.00000004282915, y: -0.6731392, z: 0.7395158, w: -0.00000006310605}
+      scale: {x: 1, y: 0.9999992, z: 0.99999815}
+    - name: DEF.Forleg.L
+      parentName: Root
+      position: {x: -0.0006370483, y: -0.00006068387, z: 0.0024737003}
+      rotation: {x: 0.000000017559993, y: 0.77833635, z: -0.62784755, w: 0.00000008283424}
+      scale: {x: 1, y: 0.9999981, z: 0.9999983}
+    - name: DEF.Foot.L
+      parentName: Root
+      position: {x: -0.0006370483, y: 0.00035239744, z: 0.0005658841}
+      rotation: {x: -0.00000008022877, y: -0.34060386, z: 0.94020694, w: 0.000000051235187}
+      scale: {x: 1, y: 1.0000006, z: 1.0000004}
+    - name: DEF.Toe.L
+      parentName: Root
+      position: {x: -0.0006370483, y: -0.00020953493, z: 0.00009724548}
+      rotation: {x: 0.00000009895024, y: -0.06300238, z: 0.9980134, w: 0.0000000818947}
+      scale: {x: 1, y: 1.0000007, z: 1.0000002}
+    - name: DEF.Upleg.R
+      parentName: Root
+      position: {x: 0.00063704816, y: 0.00012328954, z: 0.0044270772}
+      rotation: {x: -0.00000006246165, y: -0.6731392, z: 0.7395158, w: 0.0000000452357}
+      scale: {x: 1, y: 0.9999992, z: 0.9999986}
+    - name: DEF.Forleg.R
+      parentName: Root
+      position: {x: 0.00063704816, y: -0.000060683822, z: 0.0024737003}
+      rotation: {x: -0.000000007040394, y: 0.77833635, z: -0.62784755, w: -0.00000009131991}
+      scale: {x: 1, y: 0.9999981, z: 0.9999987}
+    - name: DEF.Foot.R
+      parentName: Root
+      position: {x: 0.0006370483, y: 0.00035239744, z: 0.0005658841}
+      rotation: {x: 0.00000008022877, y: -0.34060386, z: 0.94020694, w: -0.000000051235187}
+      scale: {x: 1, y: 1.0000006, z: 1.0000004}
+    - name: DEF.Toe.R
+      parentName: Root
+      position: {x: 0.0006370483, y: -0.00020953493, z: 0.00009724548}
+      rotation: {x: -0.00000009895024, y: -0.06300238, z: 0.9980134, w: -0.0000000818947}
+      scale: {x: 1, y: 1.0000007, z: 1.0000002}
+    - name: DEF.Shoulder.R
+      parentName: Root
+      position: {x: 0.00020225905, y: 0.00003096588, z: 0.0075269686}
+      rotation: {x: -0.02458716, y: 0.019156191, z: -0.5723524, w: 0.8194152}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: DEF.UpArm.R
+      parentName: Root
+      position: {x: 0.0010978342, y: 0.0003593749, z: 0.0074675004}
+      rotation: {x: -0.4317053, y: -0.11243552, z: -0.46356764, w: 0.7655677}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: DEF.ForArm.R
+      parentName: Root
+      position: {x: 0.0024669406, y: 0.00069444935, z: 0.0065227817}
+      rotation: {x: -0.52304554, y: -0.07778967, z: -0.5193895, w: 0.6712724}
+      scale: {x: 0.99999976, y: 0.99999994, z: 0.9999999}
+    - name: DEF.Hand.R
+      parentName: Root
+      position: {x: 0.003733429, y: 0.0005534612, z: 0.0055120913}
+      rotation: {x: -0.53740877, y: -0.011697095, z: -0.5532286, w: 0.6363907}
+      scale: {x: 0.99999976, y: 0.99999994, z: 0.9999997}
+    - name: DEF.Finger-01.R
+      parentName: Root
+      position: {x: 0.00399463, y: 0.00048431155, z: 0.005267527}
+      rotation: {x: -0.5745507, y: 0.051744137, z: -0.5242264, w: 0.62641895}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.9999997}
+    - name: DEF.Finger-02.R
+      parentName: Root
+      position: {x: 0.0041841133, y: 0.00041774355, z: 0.005021971}
+      rotation: {x: -0.6614094, y: 0.073176585, z: -0.52838504, w: 0.5272495}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999976}
+    - name: DEF.Thumbs-01.R
+      parentName: Root
+      position: {x: 0.0038729121, y: 0.00044710274, z: 0.0055434345}
+      rotation: {x: 0.10340636, y: 0.026995128, z: 0.94903815, w: -0.2964878}
+      scale: {x: 0.9999996, y: 0.99999976, z: 0.9999996}
+    - name: DEF.Thumbs-02.R
+      parentName: Root
+      position: {x: 0.003975026, y: 0.0002992825, z: 0.0055416236}
+      rotation: {x: 0.14787777, y: -0.17388797, z: 0.97308326, w: -0.03168964}
+      scale: {x: 0.99999964, y: 0.99999976, z: 0.9999997}
+    - name: DEF.Thumbs-03.R
+      parentName: Root
+      position: {x: 0.0039771325, y: 0.000106466934, z: 0.0054700957}
+      rotation: {x: 0.13994332, y: -0.19989756, z: 0.969656, w: 0.01497218}
+      scale: {x: 0.9999997, y: 0.99999976, z: 0.9999996}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
